@@ -79,7 +79,7 @@ Currently Learning
 Contact  
 LinkedIn: https://www.linkedin.com/in/ojalaraees/  
 GitHub: https://github.com/your-OjalaRaees 
-Email: ojalaraees222@gmail.com  
+Email: https://ojalaraees222@gmail.com  
 
 ──────────────────────────────
 
